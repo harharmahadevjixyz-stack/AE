@@ -1,0 +1,5 @@
+   Compiling autoearn-core v4.0.0 (/workspaces/AE/src/crates/autoearn-core)
+   Compiling autoearn-gui v4.0.0 (/workspaces/AE/src/crates/autoearn-gui)
+   Compiling autoearn-cli v4.0.0 (/workspaces/AE/src/crates/autoearn-cli)
+    Finished `release` profile [optimized] target(s) in 2m 16s
+BUILD_EXIT_0

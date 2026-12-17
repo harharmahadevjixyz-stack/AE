@@ -1,0 +1,14 @@
+[Unit]
+Description=sollie traffic panel
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/sollie-traffic
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+Environment=PORT=3000
+EnvironmentFile=/opt/sollie-traffic/.env
+
+[Install]
+WantedBy=multi-user.target

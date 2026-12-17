@@ -1,0 +1,14 @@
+{
+  "job": {
+    "id": "mxrhsqak",
+    "target": "https://shorturl.at/9ObM1",
+    "cap": 10000,
+    "dwell": 30,
+    "tabs": 30,
+    "views": 1649,
+    "clicks": 0,
+    "scrolls": 7370,
+    "startedAt": "2026-12-17T11:45:07.868Z",
+    "running": true
+  }
+}

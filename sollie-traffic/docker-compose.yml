@@ -1,0 +1,8 @@
+services:
+  panel:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file: .env
+    shm_size: "1gb"          # 30 Chromium tabs need shared memory headroom
+    restart: unless-stopped
